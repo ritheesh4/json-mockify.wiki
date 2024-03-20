@@ -1,6 +1,6 @@
-# JSON Mock Server Library
+# JSON Mock Server
 
-The **JSON Mock Server Library** is a lightweight tool designed to facilitate the development and testing of applications by providing a simple mock server environment. It allows users to simulate RESTful API endpoints using JSON files as data sources.
+The **json-mockify** is a lightweight tool designed to facilitate the development and testing of applications by providing a simple mock server environment. It allows users to simulate RESTful API endpoints using JSON files as data sources.
 
 ## Features
 
